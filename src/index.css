@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-body: "Work Sans", system-ui, sans-serif;
+
+  --color-bg: oklch(1 0 0);
+  --color-surface: oklch(0.96 0.015 50);
+  --color-ink: oklch(0.22 0.015 40);
+  --color-muted: oklch(0.48 0.02 40);
+  --color-terracotta: oklch(0.56 0.13 42);
+  --color-terracotta-hover: oklch(0.5 0.13 42);
+  --color-terracotta-tint: oklch(0.93 0.03 50);
+  --color-verdone: oklch(0.38 0.09 150);
+  --color-verdone-tint: oklch(0.91 0.025 145);
+  --color-bordeaux: oklch(0.32 0.11 15);
+  --color-bordeaux-tint: oklch(0.91 0.03 20);
+  --color-error: oklch(0.47 0.16 25);
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  body {
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px oklch(0.56 0.13 42 / 0.35);
+    border-radius: var(--radius-sm);
+  }
+}
