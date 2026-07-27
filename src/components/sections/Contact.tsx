@@ -27,9 +27,18 @@ export function Contact() {
     formState: { errors, isSubmitting, isSubmitSuccessful },
   } = useForm<ContactFormValues>({ mode: 'onBlur' })
 
-  const onSubmit = async () => {
-    // Placeholder: collega un provider come Formspree, Netlify Forms o un endpoint proprio.
-    await new Promise((resolve) => setTimeout(resolve, 600))
+  const onSubmit = async (data: ContactFormValues) => {
+    await fetch('/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({
+        'form-name': 'contact',
+        name: data.name,
+        email: data.email,
+        phone: data.phone ?? '',
+        consent: data.consent ? 'true' : 'false',
+      }).toString(),
+    })
     reset()
   }
 
@@ -74,11 +83,17 @@ export function Contact() {
 
         <Reveal delay={0.1}>
           <form
+            name="contact"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
             onSubmit={handleSubmit(onSubmit)}
             noValidate
             className="flex flex-col gap-5 rounded-[28px] bg-terracotta-tint p-8 md:p-10"
             aria-label="Modulo di contatto"
           >
+            <input type="hidden" name="form-name" value="contact" />
+            <input type="text" name="bot-field" className="hidden" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+
             <TextField
               label="Nome e cognome"
               autoComplete="name"

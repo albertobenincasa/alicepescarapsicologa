@@ -10,7 +10,7 @@ export function Footer() {
             <span className="font-display text-2xl text-ink">Alice Pescara</span>
             <span className="text-sm text-muted">Psicologa e Psicoterapeuta</span>
             <span className="text-sm text-muted">
-              Albo degli Psicologi della Lombardia, n. 00000
+              Ordine degli Psicologi del Piemonte, n. 10057
             </span>
           </div>
 

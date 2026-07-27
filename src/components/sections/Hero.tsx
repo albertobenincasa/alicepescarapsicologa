@@ -66,7 +66,7 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.32, ease: EASE_OUT_QUART }}
         >
           Colloqui in studio a Milano o online · Prima consulenza conoscitiva ·
-          Iscrizione Albo degli Psicologi della Lombardia n. 00000
+          Iscrizione Ordine degli Psicologi del Piemonte n. 10057
         </motion.p>
       </Container>
     </section>

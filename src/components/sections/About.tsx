@@ -5,16 +5,16 @@ import portrait from '../../assets/portrait.webp'
 
 const credentials = [
   {
-    icon: GraduationCap,
-    text: 'Laurea in Psicologia Clinica, Università degli Studi di Milano',
+    icon: ShieldCheck,
+    text: 'Iscritta all’Ordine degli Psicologi del Piemonte, n. 10057',
   },
   {
-    icon: ShieldCheck,
-    text: 'Iscritta all’Albo degli Psicologi della Lombardia, n. 00000',
+    icon: GraduationCap,
+    text: 'Psicoterapeuta a orientamento psicoanalitico, formata presso la Scuola di Psicoterapia Psicoanalitica di Torino',
   },
   {
     icon: Sprout,
-    text: 'Formazione continua in terapia cognitivo-comportamentale ed EMDR',
+    text: 'Specializzazione in età evolutiva',
   },
 ]
 
@@ -44,19 +44,31 @@ export function About() {
 
           <Reveal delay={0.08}>
             <p className="max-w-[62ch] text-[1.0625rem] leading-relaxed text-ink/90">
-              Sono Alice Pescara, psicologa e psicoterapeuta. Da oltre dieci anni
-              accompagno persone adulte in un percorso di ascolto e comprensione di
-              sé, con un approccio che unisce rigore clinico e attenzione autentica
-              alla persona che ho di fronte.
+              Sono Alice Pescara, psicologa iscritta all&rsquo;Ordine degli
+              Psicologi del Piemonte (10057) e psicoterapeuta a orientamento
+              psicoanalitico, formata presso la Scuola di Psicoterapia
+              Psicoanalitica di Torino, con specializzazione in età evolutiva.
+              Nel corso della mia formazione ho collaborato con il servizio di
+              psicologia della salute dell&rsquo;età evolutiva e collaboro
+              tuttora con Associazione Verba di Torino per il Fior di Loto, un
+              servizio antiviolenza rivolto alle persone con disabilità.
             </p>
           </Reveal>
 
           <Reveal delay={0.14}>
             <p className="max-w-[62ch] text-[1.0625rem] leading-relaxed text-ink/90">
-              Il mio lavoro parte da un&rsquo;idea semplice: prima di essere una
-              paziente, sei una persona con la sua storia, i suoi tempi e le sue
-              risorse. Il mio compito è creare uno spazio sicuro in cui queste
-              risorse possano emergere, senza giudizio e senza fretta.
+              Credo in una psicologia che si prenda cura della comunità tutta,
+              riconoscendo come parte di essa l&rsquo;essere umano in quanto
+              portatore di esperienze, vissuti e storie da raccontare.
+            </p>
+          </Reveal>
+
+          <Reveal delay={0.17}>
+            <p className="max-w-[62ch] text-[1.0625rem] leading-relaxed text-ink/90">
+              Esercito la libera professione nel mio studio privato, che vuole
+              essere uno spazio di accoglienza e condivisione del mondo interno
+              del paziente, dove lavorare insieme per comprendere bisogni e
+              significati.
             </p>
           </Reveal>
 
