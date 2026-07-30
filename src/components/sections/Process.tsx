@@ -15,7 +15,7 @@ const steps = [
   },
   {
     title: 'Il percorso',
-    text: 'Incontri con cadenza condivisa, di solito settimanale, in studio a Milano o online, con lo stesso orario protetto ogni volta.',
+    text: 'Incontri con cadenza condivisa, di solito settimanale, in studio a Torino o online, con lo stesso orario protetto ogni volta.',
   },
   {
     title: 'Verifica e continuità',

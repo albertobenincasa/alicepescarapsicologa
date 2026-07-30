@@ -43,7 +43,7 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.1, ease: EASE_OUT_QUART }}
         >
           Un percorso psicologico su misura per affrontare ansia, stress, difficoltà
-          relazionali e i momenti di cambiamento. A Milano o online, con calma e
+          relazionali e i momenti di cambiamento. A Torino o online, con calma e
           riservatezza.
         </motion.p>
 
@@ -65,7 +65,7 @@ export function Hero() {
           animate={{ opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.32, ease: EASE_OUT_QUART }}
         >
-          Colloqui in studio a Milano o online · Prima consulenza conoscitiva ·
+          Colloqui in studio a Torino o online · Prima consulenza conoscitiva ·
           Iscrizione Ordine degli Psicologi del Piemonte n. 10057
         </motion.p>
       </Container>

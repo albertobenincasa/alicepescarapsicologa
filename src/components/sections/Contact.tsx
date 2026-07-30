@@ -14,9 +14,9 @@ type ContactFormValues = {
 }
 
 const contactDetails = [
-  { icon: Mail, label: 'info@alicepescara-psicologa.it', href: 'mailto:info@alicepescara-psicologa.it' },
-  { icon: Phone, label: '+39 02 1234 5678', href: 'tel:+390212345678' },
-  { icon: MapPin, label: 'Via della Quiete 14, 20123 Milano', href: undefined },
+  { icon: Mail, label: 'psi.alicepescara@gmail.com', href: 'mailto:psi.alicepescara@gmail.com' },
+  { icon: Phone, label: '377 357 2972', href: 'tel:+393773572972' },
+  { icon: MapPin, label: 'Corso Regina Margherita 95, 10124 Torino', href: undefined },
 ]
 
 export function Contact() {
@@ -44,13 +44,9 @@ export function Contact() {
 
   return (
     <section id="contatti" className="py-24 md:py-32" aria-labelledby="contact-heading">
-      <Container className="grid gap-16 lg:grid-cols-2 lg:gap-20">
+      <Container className="grid gap-16 lg:grid-cols-2 lg:items-center lg:gap-20">
         <div className="flex flex-col gap-10">
-          <SectionHeading
-            id="contact-heading"
-            title="Parliamone"
-            lede="Scrivimi per fissare un primo colloquio conoscitivo, senza impegno. Ti risponderò entro 24–48 ore."
-          />
+          <SectionHeading id="contact-heading" title="Contatti" />
 
           <Reveal delay={0.1}>
             <ul className="flex flex-col gap-4">
@@ -72,8 +68,8 @@ export function Contact() {
           <Reveal delay={0.16}>
             <div className="overflow-hidden rounded-[16px]">
               <iframe
-                title="Mappa dello studio, Via della Quiete 14, Milano"
-                src="https://www.openstreetmap.org/export/embed.html?bbox=9.1750%2C45.4570%2C9.2050%2C45.4720&layer=mapnik&marker=45.4642%2C9.1900"
+                title="Mappa dello studio, Corso Regina Margherita 95, Torino"
+                src="https://www.google.com/maps?q=Corso+Regina+Margherita+95,+10124+Torino&output=embed"
                 className="h-72 w-full grayscale-[15%]"
                 loading="lazy"
               />

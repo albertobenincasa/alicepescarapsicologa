@@ -6,28 +6,28 @@ import { motion } from 'framer-motion'
 
 const areas = [
   {
-    image: '/children.svg',
+    image: '/undraw_children_e6ln.svg',
     tint: 'bg-terracotta-tint',
     title: 'Infanzia',
-    text: 'Un sostegno per i più piccoli e le loro famiglie, per accompagnare le prime difficoltà emotive e relazionali.',
+    text: 'Uno spazio sicuro nel quale poter esprimere le proprie emozioni, affrontare le difficoltà e scoprire le proprie risorse, attraverso il gioco e la condivisione. Un percorso costruito insieme alla famiglia, per accompagnarne la crescita con cura e sensibilità.',
   },
   {
     image: '/young.svg',
     tint: 'bg-verdone-tint',
     title: 'Adolescenza',
-    text: 'Uno spazio di ascolto per ragazze e ragazzi alle prese con cambiamenti, identità e relazioni.',
+    text: 'L’adolescenza è un periodo di grandi cambiamenti. La psicoterapia offre uno spazio di ascolto e confronto, dove poter comprendere il proprio mondo interno, affrontare le sfide specifiche del momento e crescere con maggiore consapevolezza e fiducia in sé.',
   },
   {
-    image: '/adult.svg',
+    image: '/undraw_gardening_jck1.svg',
     tint: 'bg-bordeaux-tint',
     title: 'Giovani adulti',
-    text: 'Un accompagnamento per orientarsi tra scelte, autonomia e nuove responsabilità nel passaggio all’età adulta.',
+    text: 'I giovani adulti si confrontano con scelte, cambiamenti e nuove responsabilità. Nel percorso di psicoterapia si lavora insieme per accogliere i bisogni e le complessità di questa fase della vita, trovare equilibrio, valorizzare le proprie risorse e affrontare il futuro con maggiore serenità.',
   },
   {
     image: '/fatherhood.svg',
     tint: 'bg-terracotta-tint',
     title: 'Genitorialità',
-    text: 'Un sostegno per genitori che affrontano le sfide quotidiane dell’educazione e della relazione con i figli.',
+    text: 'Uno spazio dedicato ai genitori, pensato per sostenerli nel loro ruolo di cura e accudimento. Un percorso che aiuta a comprendere meglio i bisogni propri e dei figli, ad affrontare dubbi e difficoltà e a rafforzare le proprie competenze genitoriali, vivendo la genitorialità con maggiore serenità, consapevolezza e fiducia.',
   },
 ]
 
@@ -51,10 +51,10 @@ export function Services() {
               variants={staggerItem}
               className={`flex flex-col gap-6 rounded-[28px] p-8 md:p-10 ${tint}`}
             >
-              <span className="flex h-[160px] w-[160px] items-center justify-center">
-                <img src={image} alt="" className="h-full w-full object-contain" aria-hidden="true" />
+              <span className="flex h-[180px] w-full items-center justify-start">
+                <img src={image} alt="" className="h-full w-auto max-w-full object-contain" aria-hidden="true" />
               </span>
-              <h3 className="text-xl font-medium text-ink">{title}</h3>
+              <h3 className="text-2xl font-medium text-ink">{title}</h3>
               <p className="max-w-[46ch] text-[1.0625rem] leading-relaxed text-muted">{text}</p>
             </motion.li>
           ))}
