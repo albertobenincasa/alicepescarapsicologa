@@ -3,7 +3,7 @@ import { navLinks } from '../lib/nav'
 
 export function Footer() {
   return (
-    <footer className="bg-verdone-tint pt-16 pb-10">
+    <footer className="bg-terracotta-tint pt-16 pb-10">
       <Container className="flex flex-col gap-10">
         <div className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
           <div className="flex flex-col gap-2">

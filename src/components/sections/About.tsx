@@ -1,7 +1,6 @@
 import { GraduationCap, ShieldCheck, Sprout } from 'lucide-react'
 import { Container } from '../ui/Container'
 import { Reveal } from '../ui/Reveal'
-import portrait from '../../assets/portrait.webp'
 
 const credentials = [
   {
@@ -20,19 +19,17 @@ const credentials = [
 
 export function About() {
   return (
-    <section id="chi-sono" className="bg-verdone-tint py-24 md:py-32" aria-labelledby="about-heading">
+    <section id="chi-sono" className="bg-terracotta-tint py-24 md:py-32" aria-labelledby="about-heading">
       <Container className="grid items-center gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
         <Reveal>
-          <div className="mx-auto w-full max-w-sm overflow-hidden rounded-[28px] shadow-[0_20px_45px_-25px_oklch(0.22_0.015_122_/_0.35)]">
-            <img
-              src={portrait}
-              alt="Ritratto di Alice Pescara, sorridente, luce calda naturale."
-              className="aspect-[4/5] w-full object-cover"
-              width={800}
-              height={1000}
-              loading="lazy"
-            />
-          </div>
+          <img
+            src="/alice-portrait-removebg-preview.png"
+            alt="Ritratto di Alice Pescara, sorridente, luce calda naturale."
+            className="mx-auto w-full max-w-lg"
+            width={412}
+            height={605}
+            loading="lazy"
+          />
         </Reveal>
 
         <div className="flex flex-col gap-8">
@@ -72,12 +69,7 @@ export function About() {
             </p>
           </Reveal>
 
-          <Reveal delay={0.2}>
-            <blockquote className="py-2 font-display text-[clamp(1.25rem,2vw,1.625rem)] leading-[1.4] text-bordeaux italic">
-              &ldquo;Non sei qui per essere sistemata. Sei qui per essere
-              ascoltata.&rdquo;
-            </blockquote>
-          </Reveal>
+          
 
           <Reveal delay={0.26}>
             <ul className="flex flex-col gap-3 pt-2">

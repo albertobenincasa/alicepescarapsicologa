@@ -13,7 +13,7 @@ const areas = [
   },
   {
     image: '/young.svg',
-    tint: 'bg-verdone-tint',
+    tint: 'bg-bordeaux-tint',
     title: 'Adolescenza',
     text: 'L’adolescenza è un periodo di grandi cambiamenti. La psicoterapia offre uno spazio di ascolto e confronto, dove poter comprendere il proprio mondo interno, affrontare le sfide specifiche del momento e crescere con maggiore consapevolezza e fiducia in sé.',
   },
