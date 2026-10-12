@@ -10,6 +10,7 @@ type ContactFormValues = {
   name: string
   email: string
   phone?: string
+  message?: string
   consent: boolean
 }
 
@@ -36,6 +37,7 @@ export function Contact() {
         name: data.name,
         email: data.email,
         phone: data.phone ?? '',
+        message: data.message ?? '',
         consent: data.consent ? 'true' : 'false',
       }).toString(),
     })
@@ -44,26 +46,28 @@ export function Contact() {
 
   return (
     <section id="contatti" className="py-24 md:py-32" aria-labelledby="contact-heading">
-      <Container className="grid gap-16 lg:grid-cols-2 lg:items-center lg:gap-20">
-        <div className="flex flex-col gap-10">
-          <SectionHeading id="contact-heading" title="Contatti" />
+      <Container className="grid gap-10 lg:grid-cols-2 lg:gap-20">
+        <div className="flex flex-col justify-between gap-10 rounded-[28px] bg-bordeaux-tint p-8 md:p-10">
+          <div className="flex flex-col gap-10">
+            <SectionHeading id="contact-heading" title="Contatti" />
 
-          <Reveal delay={0.1}>
-            <ul className="flex flex-col gap-4">
-              {contactDetails.map(({ icon: Icon, label, href }) => (
-                <li key={label} className="flex items-center gap-3 text-[0.975rem] text-ink/90">
-                  <Icon size={18} className="shrink-0 text-verdone" aria-hidden="true" />
-                  {href ? (
-                    <a href={href} className="hover:text-terracotta">
-                      {label}
-                    </a>
-                  ) : (
-                    <span>{label}</span>
-                  )}
-                </li>
-              ))}
-            </ul>
-          </Reveal>
+            <Reveal delay={0.1}>
+              <ul className="flex flex-col gap-4">
+                {contactDetails.map(({ icon: Icon, label, href }) => (
+                  <li key={label} className="flex items-center gap-3 text-[0.975rem] text-ink/90">
+                    <Icon size={18} className="shrink-0 text-verdone" aria-hidden="true" />
+                    {href ? (
+                      <a href={href} className="hover:text-terracotta">
+                        {label}
+                      </a>
+                    ) : (
+                      <span>{label}</span>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </Reveal>
+          </div>
 
           <Reveal delay={0.16}>
             <div className="overflow-hidden rounded-[16px]">
@@ -117,6 +121,14 @@ export function Contact() {
               autoComplete="tel"
               error={errors.phone}
               {...register('phone')}
+            />
+
+            <TextField
+              label="Messaggio"
+              as="textarea"
+              rows={5}
+              error={errors.message}
+              {...register('message')}
             />
 
             <div className="flex items-start gap-3">
