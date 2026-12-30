@@ -1,4 +1,9 @@
 @import "tailwindcss";
+@import "@fontsource/instrument-serif/latin-400.css";
+@import "@fontsource/instrument-serif/latin-400-italic.css";
+@import "@fontsource/work-sans/latin-400.css";
+@import "@fontsource/work-sans/latin-500.css";
+@import "@fontsource/work-sans/latin-600.css";
 
 @theme {
   --font-display: "Instrument Serif", Georgia, serif;
@@ -67,5 +72,46 @@
     outline: none;
     box-shadow: 0 0 0 3px oklch(0.56 0.13 42 / 0.35);
     border-radius: var(--radius-sm);
+  }
+}
+
+/* Pagine statiche privacy.html e cookie.html */
+@layer components {
+  .legal {
+    max-width: 46rem;
+    margin-inline: auto;
+    padding: 3rem 1.5rem 6rem;
+    line-height: 1.7;
+  }
+
+  .legal h1 {
+    margin-top: 2rem;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.1;
+  }
+
+  .legal h2 {
+    margin-top: 2.5rem;
+    font-size: 1.625rem;
+    line-height: 1.2;
+  }
+
+  .legal p,
+  .legal ul {
+    margin-top: 1rem;
+  }
+
+  .legal ul {
+    list-style: disc;
+    padding-left: 1.25rem;
+  }
+
+  .legal li + li {
+    margin-top: 0.5rem;
+  }
+
+  .legal a {
+    text-decoration: underline;
+    text-underline-offset: 2px;
   }
 }

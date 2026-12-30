@@ -141,7 +141,8 @@ export function Contact() {
                 {...register('consent', { required: 'Il consenso è necessario per poterti rispondere.' })}
               />
               <label htmlFor="consent" className="text-sm leading-relaxed text-muted">
-                Acconsento al trattamento dei miei dati personali secondo la{' '}
+                Acconsento al trattamento dei miei dati personali, compresi quelli sulla salute
+                eventualmente contenuti nel messaggio, secondo la{' '}
                 <a href="/privacy" className="text-ink underline underline-offset-2">
                   privacy policy
                 </a>
