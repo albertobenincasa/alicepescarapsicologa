@@ -32,7 +32,7 @@ export function Footer() {
             <a href="/cookie" className="hover:text-ink">
               Cookie Policy
             </a>
-            <span>P.IVA 00000000000</span>
+            <span>P.IVA 12775230019</span>
           </div>
         </div>
       </Container>

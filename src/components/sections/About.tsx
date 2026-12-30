@@ -65,7 +65,10 @@ export function About() {
               Esercito la libera professione nel mio studio privato, che vuole
               essere uno spazio di accoglienza e condivisione del mondo interno
               del paziente, dove lavorare insieme per comprendere bisogni e
-              significati.
+              significati. Lo studio si trova a Torino in Corso Regina
+              Margherita 95, tra il quartiere Vanchiglia e Aurora, ed è
+              facilmente raggiungibile a piedi dal centro città. La zona è ben
+              servita dai mezzi pubblici.
             </p>
           </Reveal>
 
